@@ -1,0 +1,20 @@
+{
+  "name": "master",
+  "displayName": "Master Mode",
+  "version": "1.0.0",
+  "description": "Orchestrator mode for Claude Code: plan a big feature, split it between Opus and Sonnet subagents, then check the result yourself. Keeps its plan on disk and watches your memory.",
+  "author": {
+    "name": "Chinmay Raj Nataraj",
+    "url": "https://github.com/chinmayraj28"
+  },
+  "homepage": "https://github.com/chinmayraj28/master-mode",
+  "repository": "https://github.com/chinmayraj28/master-mode",
+  "license": "MIT",
+  "keywords": [
+    "orchestrator",
+    "subagents",
+    "planning",
+    "workflow",
+    "memory"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "chinmay-master",
+  "description": "Master Mode: run big features in Claude Code as a planner with a team of subagents.",
+  "owner": {
+    "name": "Chinmay Raj Nataraj"
+  },
+  "plugins": [
+    {
+      "name": "master",
+      "source": "./",
+      "description": "Orchestrator mode for Claude Code: plan a big feature, split it between Opus and Sonnet subagents, then check the result yourself. Keeps its plan on disk and watches your memory."
+    }
+  ]
+}
